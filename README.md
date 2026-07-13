@@ -33,13 +33,13 @@ pip install pandas
 4. Run the data cleaning script:
 
 ```bash
-python project1.py
+project1INtern.ipynb
 ```
 
 5. Run the exploratory data analysis script:
 
 ```bash
-python project2.py
+project2INtern.ipynb
 ```
 
 The cleaned dataset will be saved as:
@@ -54,7 +54,7 @@ Cleaned_Dataset.csv
 DataAnalyticsProject/
 │── Dataset for Data Analytics - Sheet1.csv
 │── Cleaned_Dataset.csv
-│── project1.py
-│── project2.py
+│── project1INtern.ipynb
+│── project2INtern.ipynb
 │── README.md
 ```
